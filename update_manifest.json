@@ -1,7 +1,7 @@
 {
-  "version": "1.6.14",
+  "version": "1.6.15",
   "url": "https://github.com/ZoneJ561/psp-video-converter/releases/latest/download/PSPVideoConverterSetup.exe",
   "url_macos": "https://github.com/ZoneJ561/psp-video-converter/releases/latest/download/PSPVideoConverter-macOS.dmg",
-  "sha256": "839f61032633278ea281fce1bc25c6438838c684d77a56f99293b867ffaa320f",
-  "notes": "Adds numeric subtitle font sizes and a selected-video preview; fixes preview timing, temporary-file access, and Item Settings preview layout."
+  "sha256": "7cb9563b8f99ce1c21483897b28c18bc230b3fc4ae28587f1a91fc3237bc853f",
+  "notes": "Fixes audio gain in joined conversions, including item volume overrides; improves audio continuity and preview behavior."
 }
